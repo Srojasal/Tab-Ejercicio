@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;  
+}
+
+body {
+  margin: 0; 
+  min-height: 500px;
+  /* flexbox para centrar*/ 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  background: #eef1f5; 
+  font-family: sans-serif; 
+}
+
+.wrapper {
+  width: 90%; 
+  max-width: 480px; 
+}
+
+/* Tab-Style */
+
+.tab {
+  display: flex;
+  background: #ffffff;
+  border-radius: 12px 12px 0 0;
+  overflow: hidden;
+  box-shadow: 0 2px 8px #111111;
+}
+
+/* Button-Style*/
+
+.tab button {
+  flex: 1;    
+  padding: 16px 10px; 
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  font-weight: 600;  
+  color: #7987a2;
+  border-bottom: 3px solid transparent; 
+  transition: 0.2s;         
+}
+
+/* Button-Hover */
+
+
+.tab button:hover {
+  background: #f3f4f6; 
+  color: #374151;       
+}
+
+/* Button-Active */
+
+.tab button.active {
+  color: #2563eb;
+  border-bottom: 3px solid #2563eb;
+  background: #f8fafc; 
+}                  
+
+/* Content-Tab*/
+
+.tabcontent {
+  display: none;              
+  background: #ffffff;       
+  padding: 24px;              
+  border-radius: 0 0 12px 12px;
+}
+
+/* Titles-tab */
+.tabcontent h3 {
+  margin-top: 0;
+  color: #111827;     
+}
+
+/* Tab-paragraph */
+.tabcontent p {
+  color: #4b5563; 
+  line-height: 1.6;    
+}

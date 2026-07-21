@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Tabs</title>
+  </head>
+
+  <body>
+    <main class="wrapper">  
+      <div class="tab">
+        <button class="tablinks" onclick="Ftabs(event, 'Inicio')">Inicio</button>
+        <button class="tablinks" onclick="Ftabs(event, 'AcercaDe')">Acerca De</button>
+        <button class="tablinks" onclick="Ftabs(event, 'Contactanos')">Contacto</button>
+      </div>
+
+      <!--! Contenido del Tab -->
+      <div id="Inicio" class="tabcontent">
+        <h3>Inicio</h3>
+          <p>Lorem ipsum dolor sit amet consectetur
+            adipisicing elit. Corporis, qui!
+            Autem ipsam perferendis possimus
+            provident!</p>
+      </div>
+
+      <div id="AcercaDe" class="tabcontent">
+        <h3>Acerca De</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          Necessitatibus deleniti ut
+          minus qui aspernatur
+          assumenda.</p>
+      </div>
+
+      <div id="Contactanos" class="tabcontent">
+        <h3>Contáctanos</h3>
+        <p>Lorem ipsum dolor sit, amet
+          consectetur adipisicing elit.
+          Magni nostrum fugiat eos!</p>
+      </div>
+    </main>
+
+    <script src="Js/main.js"></script>
+  </body>
+
+</html>
